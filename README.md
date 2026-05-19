@@ -22,7 +22,7 @@ HolyBook combines elegant motion, cinematic visuals, smooth navigation, and dist
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - React Native
 - Expo
@@ -39,19 +39,11 @@ HolyBook combines elegant motion, cinematic visuals, smooth navigation, and dist
 
 ## Screenshots
 
-### Reading Experience
-
-![Reading](/screenshots/chapter.png)
-
-### Drawer Navigation
-
-![Drawer](/screenshots/books.png)
-
-### App's Landing Page
-
-![Navigation](/screenshots/home.png)
-
----
+<p>
+  <img src="/screenshots/home.png" width="30%" height="520" />
+  <img src="/screenshots/chapter.png" width="30%" height="520" />
+  <img src="/screenshots/books.png" width="30%" height="520" />
+</p>
 
 ## Getting Started
 
